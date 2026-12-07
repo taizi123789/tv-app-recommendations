@@ -22,7 +22,11 @@ jobs:
           from pathlib import Path
           from tempfile import TemporaryDirectory
 
-          sources = [("gentv", "GenTV Launcher", "Elaine-Lynn/GenTV")]
+          sources = [
+              ("gentv", "GenTV Launcher", "Elaine-Lynn/GenTV"),
+              ("lanterntv", "LanternTV", "earthpanda/LanternTV"),
+              ("hongguotv", "HongGuoTV", "earthpanda/HongGuoTV"),
+          ]
           rows = []
           changed = False
           with TemporaryDirectory() as temporary:
