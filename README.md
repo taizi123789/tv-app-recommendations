@@ -1,9 +1,3 @@
-# TV App Recommendations
+1. GenTV Launcher v3.7.26 — [gentv-tv-v3.7.26-code48.apk](apks/gentv/gentv-tv-v3.7.26-code48.apk)
 
-A curated list of apps for TVs and streaming devices.
-
-## Recommended Apps
-
-1. **GenTV Launcher**
-
-<!-- Keep GenTV Launcher at #1. Add new recommendations below it. -->
+Last updated (Beijing time): 2026-12-07 11:24
