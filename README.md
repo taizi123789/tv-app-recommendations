@@ -1,5 +1,5 @@
-1. GenTV Launcher v3.7.32 — [gentv-tv-v3.7.32-code54.apk](apks/gentv/gentv-tv-v3.7.32-code54.apk)
+1. GenTV Launcher v3.7.33 — [gentv-tv-v3.7.33-code55.apk](apks/gentv/gentv-tv-v3.7.33-code55.apk)
 2. LanternTV v0.3.15 — [LanternTV-0.3.15.apk](apks/lanterntv/LanternTV-0.3.15.apk)
 3. HongGuoTV v0.1.4 — [HongGuoTV-v0.1.4-universal.apk](apks/hongguotv/HongGuoTV-v0.1.4-universal.apk)
 
-Last checked (Beijing time): 2026-12-16 15:52
+Last checked (Beijing time): 2026-12-17 07:20
